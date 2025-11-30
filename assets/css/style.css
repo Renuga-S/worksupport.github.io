@@ -1,0 +1,19 @@
+
+/* Simple blue/white theme */
+:root{--blue:#0b74da;--light:#f6fbff;--muted:#6b7280}
+body{font-family:Inter,Segoe UI,Arial;background:var(--light);margin:0;color:#0f1724}
+.container{max-width:1000px;margin:32px auto;padding:20px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.card{background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(2,6,23,0.06);padding:18px}
+.center-login{display:flex;justify-content:center;align-items:center;height:70vh}
+.login-box{width:360px;padding:28px;background:#fff;border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,0.08)}
+.input{width:80%;padding:10px;margin:8px 0;border:1px solid #e6eef8;border-radius:6px}
+.btn{background:var(--blue);color:#fff;padding:10px 14px;border:none;border-radius:8px;cursor:pointer}
+.btn.secondary{background:#eef6ff;color:var(--blue);border:1px solid #d7ecff}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:8px;border-bottom:1px solid #eef3fb;text-align:left}
+.highlight-empty{background:#fff7f7}
+.badge{display:inline-block;padding:6px 8px;border-radius:999px;background:#eef8ff;color:var(--blue)}
+.nav{display:flex;gap:12px}
+@media(max-width:700px){.container{padding:12px}.header{flex-direction:column;align-items:flex-start}}
